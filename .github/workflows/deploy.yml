@@ -2,6 +2,9 @@ name: AUR Publish
 
 on:
   workflow_dispatch:
+  push:
+    paths:
+      - "PKGBUILD"
 
 jobs:
   publish:
