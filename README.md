@@ -1,3 +1,1 @@
-update-aur:
-
-updpkgsums -> push -> workflow_dispatch
+Moved to : https://github.com/Cleboost/missing-aur
